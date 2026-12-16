@@ -15,6 +15,8 @@ Make sure you have:
 
 ## First Steps
 
+To get started with Acme Cloud, follow these steps:
+
 1. Sign in to your Acme Cloud account.
 2. Open the dashboard.
 3. Explore the available features.
